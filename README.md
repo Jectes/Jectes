@@ -37,18 +37,16 @@ Projects document the lab environment, methodology, evidence, observed results, 
 
 ---
 
-### 🐧 Linux Administration Labs
+### 🐧 Linux Case Studies
 
 **System Recovery | Linux Administration | Hardware Diagnostics**
 
-Real troubleshooting cases with diagnostic evidence, configuration changes, validation, and lessons learned.
+A growing record of real Linux incidents, documenting the symptoms, troubleshooting hurdles, commands, and working solutions.
 
-The first case documents Kali black-screen recovery on an AMD/NVIDIA hybrid system: GRUB recovery, systemd and Xorg diagnosis, GPU and display checks, and NVIDIA open kernel module installation. Graphical login was restored; normal reboot and desktop-session validation remain pending in the recorded evidence.
-
-Includes nine practice workbooks and templates for future incidents. The practice labs are prepared exercises, not independently completed projects.
+The first case, **Kali Linux Screen Recovery**, follows recovery from a black screen: GRUB edits, terminal access, LightDM and Xorg diagnosis, and installation of a compatible NVIDIA driver. The graphical system is now operational on the laptop and external monitor.
 
 <a href="https://github.com/Jectes/Linux-Administration-Labs">
-  <img src="https://img.shields.io/badge/EXPLORE_LINUX_LABS-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Explore Linux Administration Labs" />
+  <img src="https://img.shields.io/badge/VIEW_LINUX_CASES-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="View Linux troubleshooting case studies" />
 </a>
 
 ---
