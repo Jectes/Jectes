@@ -12,7 +12,7 @@
 
 </div>
 
-I troubleshoot Windows systems and networks and build web applications. In my security labs, I compare what the user sees with what the system records. In the credential exposure lab, for example, the browser showed a sign-in error while the server log recorded the test credentials.
+I troubleshoot Windows and Linux systems and networks and build web applications. In my security labs, I compare what the user sees with what the system records. In the credential exposure lab, for example, the browser showed a sign-in error while the server log recorded the test credentials.
 
 ---
 
@@ -33,6 +33,22 @@ Projects document the lab environment, methodology, evidence, observed results, 
 
 <a href="https://github.com/Jectes/Ethical-Hacking-Labs">
   <img src="https://img.shields.io/badge/EXPLORE_LABS-2563EB?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+---
+
+### 🐧 Linux Administration Labs
+
+**System Recovery | Linux Administration | Hardware Diagnostics**
+
+Real troubleshooting cases with diagnostic evidence, configuration changes, validation, and lessons learned.
+
+The first case documents Kali black-screen recovery on an AMD/NVIDIA hybrid system: GRUB recovery, systemd and Xorg diagnosis, GPU and display checks, and NVIDIA open kernel module installation. Graphical login was restored; normal reboot and desktop-session validation remain pending in the recorded evidence.
+
+Includes nine practice workbooks and templates for future incidents. The practice labs are prepared exercises, not independently completed projects.
+
+<a href="https://github.com/Jectes/Linux-Administration-Labs">
+  <img src="https://img.shields.io/badge/EXPLORE_LINUX_LABS-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Explore Linux Administration Labs" />
 </a>
 
 ---
@@ -123,4 +139,5 @@ I have worked with Windows deployment, communications systems, equipment readine
 ![Profile Views](https://komarev.com/ghpvc/?username=Jectes&color=2563eb&style=flat-square)
 
 </div>
+
 
