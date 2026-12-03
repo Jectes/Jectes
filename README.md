@@ -43,10 +43,24 @@ Projects document the lab environment, methodology, evidence, observed results, 
 
 A growing record of real Linux incidents, documenting the symptoms, troubleshooting hurdles, commands, and working solutions.
 
-The first case, **Kali Linux Screen Recovery**, follows recovery from a black screen: GRUB edits, terminal access, LightDM and Xorg diagnosis, and installation of a compatible NVIDIA driver. The graphical system is now operational on the laptop and external monitor.
+The first case, **Kali Linux Screen Recovery**, covers GRUB edits, terminal access, LightDM and Xorg diagnosis, and installation of a compatible NVIDIA driver. Saving the Nouveau blacklist in GRUB restored normal graphical startup without manual boot-entry edits.
 
 <a href="https://github.com/Jectes/Linux-Administration-Labs">
   <img src="https://img.shields.io/badge/VIEW_LINUX_CASES-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="View Linux troubleshooting case studies" />
+</a>
+
+---
+
+### 🪟 Windows Case Studies
+
+**System Recovery | Windows Administration | Disk Encryption**
+
+A growing record of real Windows incidents, documenting the symptoms, troubleshooting hurdles, commands, and verified results.
+
+The first case, **BitLocker Recovery After Creating a Dual Boot**, documents the recovery prompt after adding Kali alongside Windows, the suspend/resume procedure, and command output confirming active BitLocker protection on the encrypted Windows volume.
+
+<a href="https://github.com/Jectes/Windows-Administration-Labs">
+  <img src="https://img.shields.io/badge/VIEW_WINDOWS_CASES-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="View Windows troubleshooting case studies" />
 </a>
 
 ---
